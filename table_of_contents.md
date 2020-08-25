@@ -1,16 +1,15 @@
-# Wiki
 Welcome to the Grip Wiki!
 
 # Table of Contents
-1. [Controllers](#controllers)
-2. [DSL](#dsl)
-3. [Exceptions](#exceptions)
-4. [Extensions](#extensions)
-5. [Handlers](#handlers)
-6. [Parsers](#parsers)
-7. [Pipes](#pipes)
-8. [Routers](#routers)
-9. [Support](#support)
+1. [Controllers](#controllers-)
+2. [DSL](#dsl-)
+3. [Exceptions](#exceptions-)
+4. [Extensions](#extensions-)
+5. [Handlers](#handlers-)
+6. [Parsers](#parsers-)
+7. [Pipes](#pipes-)
+8. [Routers](#routers-)
+9. [Support](#support-)
 
 ## Controllers [▲](#table-of-contents)
 
