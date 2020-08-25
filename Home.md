@@ -12,98 +12,80 @@ Welcome to the Grip Wiki!
 8. [Routers](#routers)
 9. [Support](#support)
 
-## Controllers
+## Controllers [▲](#table-of-contents)
 
 Contains all of the controller classes, which define the main handlers of HTTP context requests.
 
-  - [Controllers::Base]()
-  - [Controllers::Exception]()
-  - [Controllers::Filter]()
-  - [Controllers::Http]()
-  - [Controllers::WebSocket]()
-  
-[Back to the top](#table-of-contents)
+  - [Base]()
+  - [Exception]()
+  - [Filter]()
+  - [Http]()
+  - [WebSocket]()
 
-## DSL
+## DSL [▲](#table-of-contents)
 
 Contains all of the DSL functions, which define the main routing syntax.
 
-  - [DSL::Macros]()
-  
-[Back to the top](#table-of-contents)
+  - [Macros]()
 
-## Exceptions
+## Exceptions [▲](#table-of-contents)
 
 Contains all of the Grip exception classes, which are used by the framework or by the end-user.
 
-  - [Exceptions::Base]()
-  - [Exceptions::BadRequest]()
-  - [Exceptions::Forbidden]()
-  - [Exceptions::InternalServerError]()
-  - [Exceptions::MethodNotAllowed]()
-  - [Exceptions::NotFound]()
-  - [Exceptions::Unauthorized]()
+  - [Base]()
+  - [BadRequest]()
+  - [Forbidden]()
+  - [InternalServerError]()
+  - [MethodNotAllowed]()
+  - [NotFound]()
+  - [Unauthorized]()
 
-[Back to the top](#table-of-contents)
-
-## Extensions
+## Extensions [▲](#table-of-contents)
 
 Contains all of the "monkey patches", which add several features to the Crystal API to make it easier to route, handle and modify data.
 
-  - [Extensions::HTTPServerContext]()
-  - [Extensions::Number]()
-  - [Extensions::HTTPServerResponse]()
-  - [Extensions::String]()
+  - [HTTPServerContext]()
+  - [Number]()
+  - [HTTPServerResponse]()
+  - [String]()
 
-[Back to the top](#table-of-contents)
-
-## Handlers
+## Handlers [▲](#table-of-contents)
 
 Contains all of the core classes, which define the main handling unit of exception handling, filtering and pipeline middleware.
 
-  - [Handlers::Exception]()
-  - [Handlers::Exception]()
-  - [Handlers::Exception]()
+  - [Exception]()
+  - [Filter]()
+  - [Pipeline]()
 
-[Back to the top](#table-of-contents)
-
-## Parsers
+## Parsers [▲](#table-of-contents)
 
 Contains all of the parsing units, which analyze the requested context and extract possible parameters from it.
 
-  - [Parsers::ParameterBox]()
-  - [Parsers::FileUpload]()
+  - [ParameterBox]()
+  - [FileUpload]()
 
-[Back to the top](#table-of-contents)
-
-## Pipes
+## Pipes [▲](#table-of-contents)
 
 Contains all of the pipes, which can be used in pipelines as middleware to filter, authorize, log and secure the context.
 
-  - [Pipes::Base]()
-  - [Pipes::ClientIp]()
-  - [Pipes::Jwt]()
-  - [Pipes::Log]()
-  - [Pipes::PoweredByHeader]()
-  - [Pipes::SecureHeaders]()
+  - [Base]()
+  - [ClientIp]()
+  - [Jwt]()
+  - [Log]()
+  - [PoweredByHeader]()
+  - [SecureHeaders]()
 
-[Back to the top](#table-of-contents)
-
-## Routers
+## Routers [▲](#table-of-contents)
 
 Contains all of the router classes, which define the global routing functions for the framework.
 
-  - [Routers::Http]()
-  - [Routers::Route]()
-  - [Routers::WebSocket]()
+  - [Http]()
+  - [Route]()
+  - [WebSocket]()
 
-[Back to the top](#table-of-contents)
-
-## Support
+## Support [▲](#table-of-contents)
 
 Contains all of the support classes, which define a set of helper functions.
 
-  - [Support::LocaleFormat]()
-  - [Support::MimeTypes]()
-
-[Back to the top](#table-of-contents)
+  - [LocaleFormat]()
+  - [MimeTypes]()
